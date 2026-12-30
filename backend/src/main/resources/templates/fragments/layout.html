@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="_csrf" th:content="${_csrf != null ? _csrf.token : ''}"/>
     <meta name="_csrf_header" th:content="${_csrf != null ? _csrf.headerName : 'X-CSRF-TOKEN'}"/>
-    <title th:text="${title}">NexaBank</title>
+    <title th:text="${title}">Veyra Bank</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
     <div class="container-fluid nav-inner">
         <a class="navbar-brand brand-lockup" th:href="@{/login}">
             <span class="brand-mark"><i class="bi bi-layers-half"></i></span>
-            <span class="brand-wordmark"><span class="brand-name-primary">Nexa</span><span class="brand-name-secondary">Bank</span></span>
+            <span class="brand-wordmark"><span class="brand-name-primary">Veyra</span><span class="brand-name-secondary">Bank</span></span>
         </a>
         <div class="nav-actions">
             <span class="nav-secure"><i class="bi bi-shield-check"></i> Secure digital banking</span>
@@ -33,8 +33,8 @@
 <div th:fragment="navbar-auth" class="app-chrome">
     <aside class="bank-sidebar">
         <a class="navbar-brand brand-lockup sidebar-brand" th:href="@{/dashboard}">
-            <span class="brand-mark">N</span>
-            <span class="brand-wordmark"><span class="brand-name-primary">Nexa</span><span class="brand-name-secondary">Bank</span></span>
+            <span class="brand-mark">V</span>
+            <span class="brand-wordmark"><span class="brand-name-primary">Veyra</span><span class="brand-name-secondary">Bank </span></span>
         </a>
         <div class="sidebar-nav-label">BANKING</div>
         <nav class="sidebar-nav" aria-label="Main navigation">
@@ -53,7 +53,7 @@
         </div>
         <div class="sidebar-promo">
             <span class="sidebar-promo-icon"><i class="bi bi-stars"></i></span>
-            <strong>Upgrade to<br>NexaBank Plus</strong>
+            <strong>Upgrade to<br>Veyra Plus</strong>
             <p>Higher limits, better rewards and exclusive benefits.</p>
             <span class="sidebar-upgrade">Explore benefits <i class="bi bi-arrow-right"></i></span>
         </div>
@@ -92,8 +92,8 @@
 </div>
 
 <footer th:fragment="footer" class="footer-app">
-    <span class="footer-brand"><i class="bi bi-layers-half"></i> NexaBank</span>
-    <span>© 2026 NexaBank. Banking made simpler.</span>
+    <span class="footer-brand"><i class="bi bi-layers-half"></i> Veyra Bank AI</span>
+    <span>© 2026 Veyra Bank AI. Banking made simpler.</span>
     <span class="footer-secure"><i class="bi bi-shield-check"></i> Your session is protected</span>
 </footer>
 </html>

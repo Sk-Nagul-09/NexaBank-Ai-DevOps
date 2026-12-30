@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org" data-theme="light">
-<head th:replace="~{fragments/layout :: head('Overview | NexaBank')}"></head>
+<head th:replace="~{fragments/layout :: head('Overview | VeyraBank')}"></head>
 <body>
 <div class="app-shell">
     <nav th:replace="~{fragments/layout :: navbar-auth}"></nav>
@@ -31,7 +31,7 @@
                 <div class="balance-card-bottom">
                     <div class="account-owner"><span class="avatar-circle" th:text="${#strings.substring(account.username,0,1).toUpperCase()}">U</span><span><small>ACCOUNT HOLDER</small><strong th:text="${account.username}">user</strong></span></div>
                     <div class="account-number"><small>ACCOUNT ID</small><strong>#<span th:text="${account.id}">1</span></strong></div>
-                    <div class="card-network"><i class="bi bi-wifi"></i><span>NEXA</span></div>
+                    <div class="card-network"><i class="bi bi-wifi"></i><span>Veyra</span></div>
                 </div>
                 <div class="balance-orb balance-orb-one"></div><div class="balance-orb balance-orb-two"></div>
             </div>
@@ -54,7 +54,7 @@
             <article class="action-card action-deposit">
                 <div class="action-card-head"><span class="action-icon"><i class="bi bi-plus-lg"></i></span><span class="action-tag">ADD FUNDS</span></div>
                 <h3>Deposit money</h3>
-                <p>Add funds to your NexaBank account.</p>
+                <p>Add funds to your Veyra Bank account.</p>
                 <form th:action="@{/deposit}" method="post">
                     <label class="form-label" for="depositAmount">Amount</label>
                     <div class="amount-input"><span>$</span><input type="number" id="depositAmount" name="amount" step="0.01" min="0.01" placeholder="0.00" required></div>
@@ -76,7 +76,7 @@
             <article class="action-card action-transfer">
                 <div class="action-card-head"><span class="action-icon"><i class="bi bi-arrow-left-right"></i></span><span class="action-tag">SEND MONEY</span></div>
                 <h3>Transfer money</h3>
-                <p>Send funds to another NexaBank user.</p>
+                <p>Send funds to another Veyra Bank user.</p>
                 <form th:action="@{/transfer}" method="post">
                     <label class="form-label" for="toUsername">Recipient username</label>
                     <div class="plain-input"><i class="bi bi-person"></i><input type="text" id="toUsername" name="toUsername" placeholder="Enter username" required></div>
@@ -122,22 +122,22 @@
     <footer th:replace="~{fragments/layout :: footer}"></footer>
 </div>
 
-<button class="chat-fab" id="chatFab" title="Open Nexa AI" aria-label="Open Nexa AI assistant" aria-expanded="false">
+<button class="chat-fab" id="chatFab" title="Open Veyra AI" aria-label="Open Veyra AI assistant" aria-expanded="false">
     <i class="bi bi-chat-dots-fill"></i>
     <span class="chat-fab-pulse" aria-hidden="true"></span>
 </button>
 
-<section class="chat-panel" id="chatPanel" aria-label="Nexa AI assistant" aria-hidden="true">
+<section class="chat-panel" id="chatPanel" aria-label="Veyra AI assistant" aria-hidden="true">
     <div class="chat-header">
         <span class="chat-avatar"><i class="bi bi-stars"></i></span>
-        <span class="chat-title"><strong>Nexa AI</strong><small><span class="chat-online-dot"></span> Banking assistant</small></span>
+        <span class="chat-title"><strong>Veyra AI</strong><small><span class="chat-online-dot"></span> Banking assistant</small></span>
         <button type="button" class="chat-close" id="chatClose" aria-label="Close assistant"><i class="bi bi-x-lg"></i></button>
     </div>
     <div class="chat-messages" id="chatMessages" role="log" aria-live="polite">
-        <div class="chat-msg bot">Hi! I’m Nexa AI. Ask me about your balance, transactions, or everyday banking.</div>
+        <div class="chat-msg bot">Hi! I’m Veyra AI. Ask me about your balance, transactions, or everyday banking.</div>
     </div>
     <form class="chat-input-area" id="chatForm">
-        <input type="text" id="chatInput" placeholder="Ask Nexa AI..." autocomplete="off" maxlength="1000" aria-label="Message Nexa AI">
+        <input type="text" id="chatInput" placeholder="Ask Veyra AI..." autocomplete="off" maxlength="1000" aria-label="Message Veyra AI">
         <button id="chatSend" type="submit" aria-label="Send message"><i class="bi bi-send-fill"></i></button>
     </form>
     <p class="chat-disclaimer">AI responses can make mistakes. Verify important details.</p>
@@ -207,7 +207,7 @@
             appendMessage(data.reply || 'I could not find an answer. Please try again.', response.ok ? 'bot' : 'bot error');
         } catch (error) {
             pending.remove();
-            appendMessage(error.message || 'Nexa AI is temporarily unavailable. Please try again.', 'bot error');
+            appendMessage(error.message || 'Veyra AI is temporarily unavailable. Please try again.', 'bot error');
         } finally {
             input.disabled = false;
             sendButton.disabled = false;
