@@ -1,5 +1,7 @@
+[![Project Status](https://img.shields.io/badge/Status-In_Progress-yellow)](https://github.com/shashankcodes-10/NexaBank)
+
 <div align="center">
-![Project Status](https://img.shields.io/badge/Project%20Status-In%20Progress-yellow)
+
 
 # NexaBank
 
