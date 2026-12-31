@@ -1,4 +1,5 @@
 <div align="center">
+![Project Status](https://img.shields.io/badge/Project%20Status-In%20Progress-yellow)
 
 # NexaBank
 
