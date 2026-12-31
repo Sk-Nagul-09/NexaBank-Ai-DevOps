@@ -1,0 +1,15 @@
+title = "NexaBank Gitleaks Configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allow the SonarCloud project identifier, which is not a secret"
+condition = "AND"
+paths = [
+  '''^sonar-project\.properties$'''
+]
+regexTarget = "line"
+regexes = [
+  '''^sonar\.projectKey=Sk-Nagul-09_NexaBank-Ai-DevOps$'''
+]
