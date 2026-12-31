@@ -6,3 +6,7 @@
 CVE-2026-47884 exp:2027-01-31
 # Server-Sent Events stream corruption: app has no SseEmitter / text/event-stream
 CVE-2026-47890 exp:2027-01-31
+
+# Spring MVC SSE vulnerability: application does not use RouterFunction or ServerResponse.sse()
+# Reassess before expiry or when upgrading Spring Boot.
+CVE-2026-59313 exp:2027-01-31
