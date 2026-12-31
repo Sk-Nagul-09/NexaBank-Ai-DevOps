@@ -47,6 +47,7 @@ jobs:
     uses: ./.github/workflows/sonar_scan.yml
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
 
   image-scan:
     uses: ./.github/workflows/image_scan.yml
