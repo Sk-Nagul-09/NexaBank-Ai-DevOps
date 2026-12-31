@@ -1,8 +1,8 @@
 # The two marked lines are rewritten by .github/workflows/bump.yml after every image build.
 # Do not rename the markers.
 image:
-  repository: shashank971/nexabank # managed by bump.yml (repository)
-  tag: "sha-980b746" # managed by bump.yml (tag)
+  repository: nagul09/nexabank # managed by bump.yml (repository)
+  tag: "sha-db5af55" # managed by bump.yml (tag)
   pullPolicy: IfNotPresent
 
 secrets:
