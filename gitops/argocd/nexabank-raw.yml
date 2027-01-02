@@ -11,12 +11,12 @@ spec:
 
   sources:
     # everything except the Gateway
-    - repoURL: https://github.com/shashankcodes-10/NexaBank.git
+    - repoURL: https://github.com/Sk-Nagul-09/NexaBank-Ai-DevOps.git
       targetRevision: main
       path: k8s/app
 
     # the Gateway + routes: k8s/gateway-http (no domain) or k8s/gateway-https (your domain)
-    - repoURL: https://github.com/shashankcodes-10/NexaBank.git
+    - repoURL: https://github.com/Sk-Nagul-09/NexaBank-Ai-DevOps.git
       targetRevision: main
       path: k8s/gateway-https # configure:gateway-path
 

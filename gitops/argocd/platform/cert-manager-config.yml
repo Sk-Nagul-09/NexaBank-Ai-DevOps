@@ -10,7 +10,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/shashankcodes-10/NexaBank.git
+    repoURL: https://github.com/Sk-Nagul-09/NexaBank-Ai-DevOps.git
     targetRevision: main
     path: gitops/cert-manager
 

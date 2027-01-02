@@ -18,7 +18,7 @@ spec:
         valueFiles:
           - $values/gitops/observability/promtail-values.yml
 
-    - repoURL: https://github.com/shashankcodes-10/NexaBank.git
+    - repoURL: https://github.com/Sk-Nagul-09/NexaBank-Ai-DevOps.git
       targetRevision: main
       ref: values
 
