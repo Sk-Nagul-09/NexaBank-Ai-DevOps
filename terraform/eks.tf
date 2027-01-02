@@ -8,6 +8,7 @@ module "eks" {
 
   endpoint_public_access  = true
   endpoint_private_access = true
+  endpoint_public_access_cidrs = ["34.220.207.122/32"]
 
   # Whoever runs `terraform apply` (your EC2 machine's IAM role) becomes cluster admin.
   # Run kubectl from the same identity.
